@@ -1,0 +1,11 @@
+README.md
+pyproject.toml
+src/mdtoc/__init__.py
+src/mdtoc/cli.py
+src/mdtoc/core.py
+src/mdtoc.egg-info/PKG-INFO
+src/mdtoc.egg-info/SOURCES.txt
+src/mdtoc.egg-info/dependency_links.txt
+src/mdtoc.egg-info/entry_points.txt
+src/mdtoc.egg-info/top_level.txt
+tests/test_mdtoc.py
